@@ -1,0 +1,18 @@
+{
+  "frameCount": 142,
+  "perSegment": {
+    "segmentA": 48,
+    "segmentB": 47,
+    "segmentC": 47
+  },
+  "stageFrames": {
+    "stage0": 0,
+    "stage1": 47,
+    "stage2": 94,
+    "stage3": 141
+  },
+  "width": 1280,
+  "height": 720,
+  "webpQuality": 68,
+  "totalBytes": 6655014
+}

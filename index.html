@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0c0d" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>東方茶藝廊 — Concept</title>
+  <meta name="description" content="從空房，到藝廊。東方茶藝廊空間概念展示。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="東方茶藝廊 — Concept" />
+  <meta property="og:description" content="從空房，到藝廊。東方茶藝廊空間概念展示。" />
+  <meta property="og:url" content="https://bohamfu-ops.github.io/scroll-build-lab/" />
+  <meta property="og:image" content="https://bohamfu-ops.github.io/scroll-build-lab/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="東方茶藝廊 — Concept" />
+  <meta name="twitter:description" content="從空房，到藝廊。東方茶藝廊空間概念展示。" />
+  <meta name="twitter:image" content="https://bohamfu-ops.github.io/scroll-build-lab/og.png" />
+  <link rel="preload" as="image" href="./assets/frames/frame-000.webp" type="image/webp" fetchpriority="high" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Chrome -->
+  <header class="top-bar" role="banner">
+    <div class="top-bar__inner">
+      <div class="brand-lockup">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-title">SCROLL BUILD LAB</span>
+      </div>
+      <div class="top-bar__right">
+        <span class="load-pill" id="load-pill" aria-live="polite">載入中…</span>
+        <span class="concept-badge">Concept</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Scroll-Driven Build Track -->
+    <section class="scrub-track" id="scrub-track" aria-label="茶藝廊空間捲動區">
+      <div class="scrub-stage" id="scrub-stage">
+        <div class="canvas-wrap" id="canvas-wrap">
+          <canvas
+            id="build-canvas"
+            width="1280"
+            height="720"
+            role="img"
+            aria-label="東方茶藝廊空間視覺畫面：由空毛胚逐步呈現月亮門、花崗岩中島與青瓷茶器"
+          ></canvas>
+
+          <!-- Reduced-Motion Segmented Crossfade Fallback -->
+          <div class="reduced-motion-stages" id="reduced-motion-stages">
+            <img
+              class="rm-stage is-active"
+              data-stage="0"
+              loading="lazy"
+              src="./assets/stages-webp/stage-0-shell.webp"
+              alt="Stage 01 空毛胚：冷調日光下的原始灰色水泥背牆、暖灰夯土側牆與深灰板岩地坪"
+            />
+            <img
+              class="rm-stage"
+              data-stage="1"
+              loading="lazy"
+              src="./assets/stages-webp/stage-1-structure.webp"
+              alt="Stage 02 月亮門立起：中央黑板岩疊石牆與正圓月亮門立起，左右兩側煙燻胡桃木層架落位"
+            />
+            <img
+              class="rm-stage"
+              data-stage="2"
+              loading="lazy"
+              src="./assets/stages-webp/stage-2-furniture.webp"
+              alt="Stage 03 石島台進場：中央粗劈花崗岩中島進場，右前景擺設胡桃木長茶桌與扶手椅"
+            />
+            <img
+              class="rm-stage"
+              data-stage="3"
+              loading="lazy"
+              src="./assets/stages-webp/stage-3-finished.webp"
+              alt="Stage 04 茶器就位，亮燈：青瓷茶器陳列於胡桃木層架與花崗岩中島，左前景黑石淺水缽注水，2700K 藝廊暖光"
+            />
+          </div>
+
+          <div class="vignette-overlay" aria-hidden="true"></div>
+        </div>
+
+        <!-- Editorial Chapter Overlay + Bottom Progress Line & 4 Stage Ticks -->
+        <div class="hud-bottom">
+          <div class="chapter-panel" id="chapter-panel" aria-live="polite">
+            <div class="chapter-meta">
+              <span class="chapter-step" id="chapter-step">01 / 04</span>
+              <span class="chapter-hint" id="scroll-hint">往下滑動瀏覽</span>
+            </div>
+            <h1 class="chapter-title" id="chapter-title">Stage 01 空毛胚</h1>
+            <p class="chapter-desc" id="chapter-desc">冷調日光下的原始水泥背牆與深灰板岩地坪，留出對稱軸線的空白起點。</p>
+          </div>
+
+          <nav class="timeline-bar" aria-label="空間階段進度">
+            <div class="progress-rail" id="progress-rail">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="stage-ticks" role="list">
+              <button type="button" class="stage-tick is-active" data-target="0" data-stage-idx="0" role="listitem" aria-label="Stage 01 空毛胚">
+                <span class="tick-mark" aria-hidden="true"></span>
+                <span class="tick-code">01</span>
+                <span class="tick-name">空毛胚</span>
+              </button>
+              <button type="button" class="stage-tick" data-target="0.3333" data-stage-idx="1" role="listitem" aria-label="Stage 02 月亮門立起">
+                <span class="tick-mark" aria-hidden="true"></span>
+                <span class="tick-code">02</span>
+                <span class="tick-name">月亮門立起</span>
+              </button>
+              <button type="button" class="stage-tick" data-target="0.6667" data-stage-idx="2" role="listitem" aria-label="Stage 03 石島台進場">
+                <span class="tick-mark" aria-hidden="true"></span>
+                <span class="tick-code">03</span>
+                <span class="tick-name">石島台進場</span>
+              </button>
+              <button type="button" class="stage-tick" data-target="1" data-stage-idx="3" role="listitem" aria-label="Stage 04 茶器就位，亮燈">
+                <span class="tick-mark" aria-hidden="true"></span>
+                <span class="tick-code">04</span>
+                <span class="tick-name">茶器就位</span>
+              </button>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Poetic Ending Screen (Zero behind-the-scenes or tool explanation) -->
+    <section class="finale-screen" id="finale" aria-labelledby="finale-heading">
+      <div class="finale-inner">
+        <h2 class="finale-title" id="finale-heading">從空房，到藝廊。</h2>
+        <div class="finale-actions">
+          <button type="button" class="btn-reverse" id="btn-reverse">
+            <span aria-hidden="true">↑</span> 回到起點
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <output id="sbl-perf-probe" class="sr-only" aria-hidden="true"></output>
+  <script src="./app.js" defer></script>
+</body>
+</html>
